@@ -13,7 +13,7 @@ In this lab, you’ve learned about edge sensitive circuits and explored some of
 
 ## Names
 
-Colby Allen
+Austin Bartram, Colby Allen
 
 ## Summary
 
